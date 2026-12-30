@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1200&color=6E40C9&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Arijit+Das+%F0%9F%91%8B;Backend+Developer;Building+Scalable+Backend+Systems;AI+%7C+Cloud+%7C+System+Design;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1200&color=6E40C9&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Arijit+Das+%F0%9F%91%8B;Backend+Developer;Building+Scalable+Backend+Systems;AI+%7C+Cloud+%7C+System+Design;Always+Learning+Something+New" alt="Typing intro: Arijit Das, Backend Developer" />
 </div>
 
 <br/>
@@ -19,7 +19,7 @@
 [![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/arijit_das)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/arijitdas2002)
 
-<img src="https://komarev.com/ghpvc/?username=arijit2002&style=for-the-badge&color=6E40C9" />
+<img src="https://komarev.com/ghpvc/?username=arijit2002&style=for-the-badge&color=6E40C9" alt="Profile views" />
 
 </div>
 
@@ -112,7 +112,7 @@ crm        : Medallia • Qualtrics • Tableau
 <summary><b>☁️ Cloud & Hosting</b></summary>
 <br/>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
@@ -141,7 +141,8 @@ crm        : Medallia • Qualtrics • Tableau
 
 | Certification | Issuer | Badge |
 |---|---|---|
-| AWS Cloud Quest: Cloud Practitioner | Amazon Web Services | <img src="aws-certified-cloud-practitioner.png" height="80" alt="AWS Cloud Quest" /> |
+| AWS Certified Cloud Practitioner | Amazon Web Services | <img src="aws-certified-cloud-practitioner.png" height="80" alt="AWS Certified Cloud Practitioner" /> |
+| AWS Cloud Quest: Cloud Practitioner | Amazon Web Services | ![AWS Cloud Quest](https://img.shields.io/badge/AWS_Cloud_Quest-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) |
 | Fortinet Network Security Associate 1 | Fortinet | ![Fortinet NSE 1](https://img.shields.io/badge/Fortinet_NSE_1-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) |
 | Fortinet Network Security Associate 2 | Fortinet | ![Fortinet NSE 2](https://img.shields.io/badge/Fortinet_NSE_2-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) |
 | Medallia Product Certified | Medallia | <img src="medallia-product-certification.png" height="80" alt="Medallia Product Certification" /> |
@@ -157,17 +158,6 @@ crm        : Medallia • Qualtrics • Tableau
 <div align="center">
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=arijit2002&theme=tokyonight&hide_border=true&border_radius=10)](https://git.io/streak-stats)
-
-<!-- <table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=arijit2002&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arijit2002&langs_count=10&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" />
-    </td>
-  </tr>
-</table> -->
 
 </div>
 
