@@ -35,8 +35,8 @@
 name       : Arijit Das
 role       : Backend Developer
 focus      : Backend Development • AI • Cloud
-stack      : Node.js • React • Flask
-databases  : MongoDB • Oracle • MySQL
+stack      : Node.js • Spring Boot • React • Flask
+databases  : PostgreSQL • MongoDB • Oracle • MySQL
 cloud      : AWS
 crm        : Medallia • Qualtrics • Tableau
 ```
@@ -47,7 +47,7 @@ crm        : Medallia • Qualtrics • Tableau
 - 🌱 Exploring AI Agents & LLM Applications
 - ☁️ AWS Certified Cloud Practitioner
 - 🛡️ Interested in Database Security
-- 💬 Ask me about Node.js, Spring Boot, React, MongoDB & System Design
+- 💬 Ask me about Node.js, Spring Boot, React, PostgreSQL, MongoDB & System Design
 - ⚡ Fun fact: I enjoy trekking almost as much as I enjoy debugging.
 
 </td>
@@ -91,7 +91,9 @@ crm        : Medallia • Qualtrics • Tableau
 <summary><b>🗄️ Databases</b></summary>
 <br/>
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 </details>
@@ -110,6 +112,7 @@ crm        : Medallia • Qualtrics • Tableau
 <summary><b>☁️ Cloud & Hosting</b></summary>
 <br/>
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
@@ -129,6 +132,17 @@ crm        : Medallia • Qualtrics • Tableau
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 </details>
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Product-Management-System-PostgreSQL](https://github.com/arijit2002/Product-Management-System-PostgreSQL) | RESTful product management CRUD backend backed by PostgreSQL | Java · Spring Boot · PostgreSQL |
+| [Port_Scanner](https://github.com/arijit2002/Port_Scanner) | Lightweight local network port scanner | Python |
+| [crime_lab](https://github.com/arijit2002/crime_lab) | Python-based application | Python |
+| [weather](https://github.com/arijit2002/weather) | Weather web application | HTML · CSS · JavaScript |
 
 ---
 
