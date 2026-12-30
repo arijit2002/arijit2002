@@ -135,17 +135,6 @@ crm        : Medallia • Qualtrics • Tableau
 
 ---
 
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [Product-Management-System-PostgreSQL](https://github.com/arijit2002/Product-Management-System-PostgreSQL) | RESTful product management CRUD backend backed by PostgreSQL | Java · Spring Boot · PostgreSQL |
-| [Port_Scanner](https://github.com/arijit2002/Port_Scanner) | Lightweight local network port scanner | Python |
-| [crime_lab](https://github.com/arijit2002/crime_lab) | Python-based application | Python |
-| [weather](https://github.com/arijit2002/weather) | Weather web application | HTML · CSS · JavaScript |
-
----
-
 ## 🏅 Certifications
 
 <div align="center">
@@ -156,7 +145,8 @@ crm        : Medallia • Qualtrics • Tableau
 | Fortinet Network Security Associate 1 | Fortinet | ![Fortinet NSE 1](https://img.shields.io/badge/Fortinet_NSE_1-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) |
 | Fortinet Network Security Associate 2 | Fortinet | ![Fortinet NSE 2](https://img.shields.io/badge/Fortinet_NSE_2-EE3124?style=for-the-badge&logo=fortinet&logoColor=white) |
 | Medallia Product Certified | Medallia | <img src="medallia-product-certification.png" height="80" alt="Medallia Product Certification" /> |
-| Technology Consultant | Qualtrics | ![Qualtrics](https://img.shields.io/badge/Qualtrics_Technology_Consultant-00BCD4?style=for-the-badge&logoColor=white) |
+| Employee Experience Technology Consultant | Qualtrics | ![Qualtrics EX](https://img.shields.io/badge/Qualtrics_EX_Technology_Consultant-00BCD4?style=for-the-badge&logoColor=white) |
+| Customer Experience Technology Consultant | Qualtrics | ![Qualtrics CX](https://img.shields.io/badge/Qualtrics_CX_Technology_Consultant-00BCD4?style=for-the-badge&logoColor=white) |
 
 </div>
 
